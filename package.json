@@ -46,7 +46,7 @@
     "url": "https://github.com/neurostunt/gistenv/issues"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.7.3",
+    "@inquirer/prompts": "^9.0.0",
     "commander": "^15.0.0"
   },
   "devDependencies": {
